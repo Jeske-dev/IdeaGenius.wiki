@@ -1,4 +1,4 @@
-#Idea Genius
+# Idea Genius
 
 IdeaGenius is a powerful tool that aims to streamline the project idea generation process. Whether you're a seasoned developer looking for your next big project or a newbie searching for inspiration, this API has got you covered.
 
